@@ -42,5 +42,3 @@ A continuación se describen los archivos incluidos:
   Código fuente en LaTeX del documento final.
 
 
-**Autores:**  
-SDH Nevera Team
